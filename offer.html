@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Special Internet Offer - Demo</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #091b38, #205caf);
+            padding: 20px;
+        }
+
+        .offer-card {
+            background: white;
+            width: 100%;
+            max-width: 450px;
+            padding: 40px;
+            border-radius: 24px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+        }
+
+        .badge {
+            background: #e5f7eb;
+            color: #21834b;
+            padding: 9px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .internet-icon {
+            font-size: 65px;
+            margin-bottom: 15px;
+        }
+
+        .data {
+            font-size: 85px;
+            font-weight: 800;
+            color: #153d73;
+            line-height: 1.2;
+        }
+
+        .data span {
+            font-size: 40px;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #102a4d;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        .discount {
+            margin: 25px 0;
+            padding: 20px;
+            border-top: 1px solid #e2e8f0;
+            border-bottom: 1px solid #e2e8f0;
+            color: #21834b;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        .claim-btn {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 10px;
+            background: #205caf;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .claim-btn:hover {
+            background: #154584;
+            transform: translateY(-2px);
+        }
+
+        .note {
+            color: #64748b;
+            font-size: 12px;
+            margin-top: 20px;
+            line-height: 1.6;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.65);
+            backdrop-filter: blur(6px);
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 40px;
+            width: 100%;
+            max-width: 420px;
+            border-radius: 24px;
+            text-align: center;
+            animation: popup 0.4s ease;
+        }
+
+        .celebration {
+            font-size: 75px;
+            margin-bottom: 20px;
+        }
+
+        .modal-content h2 {
+            color: #21834b;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .modal-content p {
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        @keyframes popup {
+
+            from {
+                opacity: 0;
+                transform: scale(0.7);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="offer-card">
+
+        <div class="badge">
+            SPECIAL PROMOTIONAL DEMO
+        </div>
+
+        <div class="internet-icon">
+            🌐
+        </div>
+
+        <div class="data">
+            15 <span>GB</span>
+        </div>
+
+        <h1>FREE INTERNET</h1>
+
+        <p class="description">
+            Explore our special internet reward
+            demonstration and discover your offer.
+        </p>
+
+        <div class="discount">
+            100% FREE
+        </div>
+
+        <button class="claim-btn" onclick="claimOffer()">
+            Claim 15 GB — Demo
+        </button>
+
+        <p class="note">
+            Promotional simulation only.
+            No real internet package will be activated.
+        </p>
+
+    </div>
+
+
+    <!-- Congratulations Message -->
+
+    <div class="modal" id="successModal">
+
+        <div class="modal-content">
+
+            <div class="celebration">🎉</div>
+
+            <h2>Congratulations!</h2>
+
+            <p>
+                You have successfully completed
+                the 15 GB free internet offer demonstration.
+                <br><br>
+                No actual mobile data has been activated.
+            </p>
+
+            <button class="claim-btn" onclick="continuePage()">
+                Continue
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        function claimOffer() {
+
+            document.getElementById("successModal")
+                .style.display = "flex";
+
+        }
+
+        function continuePage() {
+
+            window.location.href = "index.html";
+
+        }
+
+    </script>
+
+</body>
+</html>

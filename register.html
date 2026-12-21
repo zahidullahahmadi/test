@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Account | Account Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <div class="brand">ACCOUNT PORTAL</div>
+
+        <div class="welcome">
+            <h1>Start Your Journey.</h1>
+            <p>Create your personal account by completing a few simple steps.</p>
+        </div>
+
+        <p class="copyright">Account Management System</p>
+
+    </div>
+
+    <div class="form-section">
+
+        <h2>Create Account</h2>
+
+        <p class="subtitle">
+            Please complete the registration form using fictional test information.
+        </p>
+
+        <form id="registerForm">
+
+            <div class="form-row">
+
+                <div class="input-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname"
+                           placeholder="Enter your name" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="fname">Father's Name</label>
+                    <input type="text" id="fname"
+                           placeholder="Enter father's name" required>
+                </div>
+
+            </div>
+
+            <div class="input-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                       placeholder="Enter your phone number"
+                       pattern="[+0-9 \(\)\-]{7,20}" required>
+            </div>
+
+            <!-- Job Title and Organization -->
+
+            <div class="form-row">
+
+                <div class="input-group">
+                    <label for="jobTitle">Job Title</label>
+                    <input type="text" id="jobTitle"
+                           placeholder="Enter your job title"
+                           maxlength="100" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="organization">Organization</label>
+                    <input type="text" id="organization"
+                           placeholder="Enter your organization"
+                           maxlength="150" required>
+                </div>
+
+            </div>
+
+            <div class="input-group">
+                <label for="address">Address</label>
+                <textarea id="address" rows="2"
+                          placeholder="Enter your complete address"
+                          required></textarea>
+            </div>
+
+            <div class="input-group">
+
+                <label for="password">Password</label>
+
+                <div class="password-box">
+
+                    <input type="password" id="password"
+                           placeholder="Create a strong test password"
+                           autocomplete="new-password"
+                           minlength="12" required>
+
+                    <button type="button" class="show-password"
+                            onclick="togglePassword('password', this)">
+                        Show
+                    </button>
+
+                </div>
+
+                <div class="strength-bar">
+                    <div id="strengthFill"></div>
+                </div>
+
+                <small id="strengthText">
+                    Password must contain at least 12 characters.
+                </small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label for="confirmPassword">Confirm Password</label>
+
+                <div class="password-box">
+
+                    <input type="password" id="confirmPassword"
+                           placeholder="Confirm your password"
+                           autocomplete="new-password"
+                           required>
+
+                    <button type="button" class="show-password"
+                            onclick="togglePassword('confirmPassword', this)">
+                        Show
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p class="error-message" id="errorMessage"></p>
+
+            <button type="submit" class="primary-btn">
+                Create Account
+            </button>
+
+            <div class="bottom-text">
+
+                Already have an account?
+
+                <a href="index.html">Sign In</a>
+
+            </div>
+
+            <p class="demo-note">
+                Demonstration only. Use fictional information.
+                Never use your real account password.
+                Passwords are stored as salted hashes.
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<div class="modal" id="successModal">
+
+    <div class="modal-content">
+
+        <div class="success-icon">&#10003;</div>
+
+        <h2 id="modalTitle">Congratulations!</h2>
+
+        <p id="modalMessage"></p>
+
+        <button class="primary-btn" onclick="closeModal()">
+            Continue to Login
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

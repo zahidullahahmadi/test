@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Account Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <div class="brand">
+            ACCOUNT PORTAL
+        </div>
+
+        <div class="welcome">
+
+            <h1>Welcome Back!</h1>
+
+            <p>
+                Explore our account management
+                and promotional demonstration portal.
+            </p>
+
+        </div>
+
+        <p class="copyright">
+            Account Management System
+        </p>
+
+    </div>
+
+    <div class="form-section">
+
+        <h2>Sign In </h2>
+
+        <p class="subtitle">
+            Sign in with the email address and password used to register.
+        </p>
+
+        <form id="loginForm">
+
+            <div class="input-group">
+
+                <label for="email">
+                    Email Address
+                </label>
+
+                <input type="email"
+                       id="email"
+                       autocomplete="username"
+                       required>
+                    
+            </div>
+
+            <div class="input-group">
+
+                <label for="password">
+                     Password
+                </label>
+
+                <div class="password-box">
+
+                    <input type="password"
+                           id="password"
+                           autocomplete="current-password"
+                           required>
+
+                    <button type="button"
+                            class="show-password"
+                            onclick="togglePassword('password', this)">
+                        Show
+                    </button>
+
+                </div>
+
+            </div>
+
+            <p class="error-message" id="errorMessage"></p>
+
+            <button type="submit" class="primary-btn">
+
+                Sign In
+
+            </button>
+
+            <div class="bottom-text">
+
+                Don't have an account?
+
+                <a href="register.html">
+                    Create Account
+                </a>
+
+            </div>
+
+            <p class="demo-note">
+
+                Demonstration only. Passwords are checked against salted hashes;
+                plaintext passwords are not stored.
+
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- JavaScript Connection -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
